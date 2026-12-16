@@ -10,3 +10,4 @@ Open `index.html` in any web browser.
 2. Create a feature branch (`feature/<task-name>`).
 3. Open a Pull Request and get at least one peer review before merging.
 4. Delete merged branches locally and remotely to keep the repo tidy.
+5. This is a new bullet by Peter Du Bois
